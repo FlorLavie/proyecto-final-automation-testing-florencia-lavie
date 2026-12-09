@@ -1,0 +1,30 @@
+[
+  {
+    "case": "usuario_valido",
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "should_login": true,
+    "error": ""
+  },
+  {
+    "case": "usuario_bloqueado",
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "should_login": false,
+    "error": "Sorry, this user has been locked out."
+  },
+  {
+    "case": "password_incorrecta",
+    "username": "standard_user",
+    "password": "clave_invalida",
+    "should_login": false,
+    "error": "Username and password do not match any user in this service"
+  },
+  {
+    "case": "campos_vacios",
+    "username": "",
+    "password": "",
+    "should_login": false,
+    "error": "Username is required"
+  }
+]
